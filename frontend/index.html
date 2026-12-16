@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière Cinema — Luxury Cinema &amp; Ticket Booking</title>
+  <link rel="stylesheet" href="css/landing.css" />
+</head>
+<body>
+  <div class="figma-frame">
+    <!-- 1. HERO SECTION (1280 x 785) -->
+    <section class="hero-section">
+      <img
+        class="hero-bg-img"
+        src="https://media.istockphoto.com/id/1440627430/photo/private-luxury-home-cinema-room.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=UMkArjW6KVCNEHQlMtLoCwpStbp7YK_I-nFbOJ77gy8="
+        alt="Lumière Cinema Luxury Screening Hall"
+      />
+      <div class="hero-overlay"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-line2"></div>
+
+      <nav class="top-navbar" aria-label="Primary Navigation">
+        <a href="index.html" class="brand-logo-link">LUMIÈRE</a>
+
+        <div class="nav-links">
+          <a class="nav-link nav-link-1 active" href="index.html">Home</a>
+          <a class="nav-link nav-link-2" href="movies.html">Movies</a>
+          <a class="nav-link nav-link-3" href="#about">About us</a>
+          <a class="nav-link nav-link-4" href="#services">Services</a>
+          <a class="nav-link nav-link-5" href="#location">Location</a>
+        </div>
+
+        <a href="booking.html" class="nav-book-btn">Book Now</a>
+        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn">Light Theme</button>
+      </nav>
+
+      <h1 class="hero-title">Find Your Perfect Screening – Luxury In Every Frame</h1>
+      <p class="hero-subtitle">
+        Discover Handpicked Blockbusters, IMAX Laser Projection, And VIP Lounges In Alexandria.
+      </p>
+
+      <a href="#about" class="scroll-down-link" aria-label="Scroll to About Us">
+        <img src="assets/icons/scroll.svg" alt="" width="19" height="15" />
+      </a>
+    </section>
+
+    <!-- 2. ABOUT US SECTION -->
+    <section id="about" class="about-section">
+      <div class="experience-badge" aria-label="35 years of experience">
+        <span class="badge-frame"></span>
+        <span class="badge-inner"></span>
+        <span class="badge-notch badge-notch-top"></span>
+        <span class="badge-notch badge-notch-bottom"></span>
+        <span class="experience-number">35</span>
+        <span class="experience-label">years<br />of experience</span>
+      </div>
+
+      <span class="eyebrow-gold about-eyebrow">About Us</span>
+      <h2 class="about-title">
+        Who We Are: Crafting Memorable Screenings, One Premiere At A Time
+      </h2>
+      <p class="about-copy">
+        At our core, we believe that every journey to the movies deserves a theater that feels extraordinary. With a
+        passion for visual precision and guest comfort, we carefully curate blockbusters, IMAX Laser spectacles, and
+        Gold VIP lounges tailored to every moviegoer. From intimate date nights to grand premieres, Lumière Cinema
+        turns every screening into an unforgettable memory, with impeccable service at every visit.
+      </p>
+
+      <!-- Decorative service strip that appears in the light Figma frame overlapping the About section -->
+      <div class="about-service-strip" aria-hidden="true">
+        <div class="strip-item strip-item-1">
+          <span class="strip-icon-wrap">
+            <img src="assets/icons/spa.png" alt="" width="34" height="34" />
+          </span>
+          <span class="strip-title">Spa</span>
+          <span class="strip-desc">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa</span>
+        </div>
+        <div class="strip-item strip-item-2">
+          <span class="strip-icon-wrap">
+            <img src="assets/icons/shuttle.png" alt="" width="34" height="34" />
+          </span>
+          <span class="strip-title">Shuttle</span>
+          <span class="strip-desc">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa</span>
+        </div>
+        <div class="strip-item strip-item-3">
+          <span class="strip-icon-wrap">
+            <img src="assets/icons/security.png" alt="" width="34" height="34" />
+          </span>
+          <span class="strip-title">Security</span>
+          <span class="strip-desc">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa</span>
+        </div>
+        <div class="strip-item strip-item-4">
+          <span class="strip-icon-wrap">
+            <img src="assets/icons/dining.png" alt="" width="34" height="34" />
+          </span>
+          <span class="strip-title">Dining</span>
+          <span class="strip-desc">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FOUR FEATURED MOVIES (254 x 373 EACH) -->
+    <section class="featured-movies-section" aria-label="Now Showing Featured Movies">
+      <div id="featured-movies-row" class="movies-row"></div>
+    </section>
+
+    <!-- 4. OUR SERVICES GRID -->
+    <section id="services" class="services-section">
+      <span class="eyebrow-gold services-eyebrow">Our Services</span>
+      <h2 class="services-heading">Experience Comfort, Convenience, And Care</h2>
+
+      <!-- Row 1 (y = 1748) -->
+      <article class="service-item" style="left: 357px; top: 0px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/wifi.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title service-title--caps">IMAX Laser</h3>
+        <p class="service-desc">Dual 4K laser projection on a floor-to-ceiling curved screen delivers breathtaking clarity, contrast, and depth in every single frame.</p>
+      </article>
+      <article class="service-item" style="left: 641px; top: 0px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/parking.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title">Dolby Atmos</h3>
+        <p class="service-desc">360-degree spatial surround sound engineered to place every whisper, explosion, and musical note right around your seat.</p>
+      </article>
+      <article class="service-item" style="left: 925px; top: 0px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/housekeeping.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title">4DX Motion</h3>
+        <p class="service-desc">Synchronized motion seats with wind, mist, and lighting effects that bring every action scene to life around you.</p>
+      </article>
+
+      <!-- Row 2 (y = 1975) -->
+      <article class="service-item service-item--laundry" style="left: 70px; top: 227px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/laundry.png" alt="" width="36" height="36" />
+        </span>
+        <h3 class="service-title">GOLD VIP Lounge</h3>
+        <p class="service-desc">Plush fully reclining leather armchairs with private lounge access and priority service before every showtime.</p>
+      </article>
+      <article class="service-item" style="left: 357px; top: 227px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/concierge.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title">24/7 Concierge</h3>
+        <p class="service-desc">Dedicated guest support for group bookings, accessibility requests, gift cards, and special cinema celebrations.</p>
+      </article>
+      <article class="service-item" style="left: 644px; top: 227px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/breakfast.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title">Gourmet Dining</h3>
+        <p class="service-desc">Artisan popcorn, gourmet sliders, and craft mocktails delivered quietly right to your seat during the film.</p>
+      </article>
+      <article class="service-item" style="left: 931px; top: 227px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/gym.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title">Instant E-Tickets</h3>
+        <p class="service-desc">Skip the box office queue with contactless QR passes sent straight to your phone before you arrive at the cinema.</p>
+      </article>
+
+      <!-- Row 3 (light theme only, y = 2221) -->
+      <article class="service-item service-item--extra" style="left: 70px; top: 473px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/spa.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title">Accessibility</h3>
+        <p class="service-desc">Step-free auditorium access, companion seating, and sensory-friendly screenings designed for every guest.</p>
+      </article>
+      <article class="service-item service-item--extra" style="left: 357px; top: 473px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/shuttle.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title">Private Screenings</h3>
+        <p class="service-desc">Reserve an entire luxury auditorium for corporate events, birthdays, or private premieres with tailored catering.</p>
+      </article>
+      <article class="service-item service-item--extra" style="left: 644px; top: 473px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/security.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title">Valet Parking</h3>
+        <p class="service-desc">Dedicated underground parking with complimentary validation and valet service for our Gold VIP lounge guests.</p>
+      </article>
+      <article class="service-item service-item--extra" style="left: 931px; top: 473px;">
+        <span class="service-icon-wrap">
+          <img class="service-icon-img" src="assets/icons/dining.png" alt="" width="34" height="34" />
+        </span>
+        <h3 class="service-title">Midnight Premieres</h3>
+        <p class="service-desc">First-night openings for the biggest franchise releases, complete with collectible passes and premiere events.</p>
+      </article>
+    </section>
+
+    <!-- 5. WHY CHOOSE US / FAQ -->
+    <section class="why-section">
+      <div class="why-image-wrap">
+        <img
+          class="why-image"
+          src="https://archello.s3.eu-central-1.amazonaws.com/images/2020/10/21/metaphor-interior-architecture-cin--polis--modern-sophisticated-movie-theater-cinemas-archello.1603261330.2612.jpg"
+          alt="Lumière Cinema VIP Lounge Interior"
+        />
+      </div>
+      <img class="why-award" src="assets/icons/award.svg" alt="" width="57" height="47" />
+
+      <span class="eyebrow-gold why-eyebrow">Why Choose Us</span>
+      <h2 class="why-heading">Unmatched Quality, Trust, And Service</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-trigger">
+            <span class="faq-question">What screening formats are available?</span>
+            <span class="faq-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body">
+            We offer Standard Laser, IMAX with Laser, 4DX multi-sensory motion halls, and our signature GOLD VIP
+            recliner lounges across all Lumière Cinema branches.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger">
+            <span class="faq-question">Can I pre-order snacks and drinks?</span>
+            <span class="faq-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body">
+            Yes. You can reserve gourmet combos during online checkout or order directly from your seat in GOLD halls
+            before the trailers conclude.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger">
+            <span class="faq-question">Are tickets refundable or exchangeable?</span>
+            <span class="faq-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body">
+            Tickets can be exchanged for another showtime up to 2 hours prior to the screening from your Lumière account
+            or at the concierge desk.
+          </div>
+        </div>
+
+        <div class="faq-item open">
+          <button type="button" class="faq-trigger">
+            <span class="faq-question">How can I book?</span>
+            <span class="faq-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body">
+            Booking is easy through our website—hover over any movie poster, select your preferred hall, date, and seats,
+            and confirm your e-ticket in seconds.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TESTIMONIALS -->
+    <section class="testimonials-section">
+      <span class="eyebrow-gold testimonials-eyebrow">Testimonials</span>
+      <h2 class="testimonials-heading">What Our Clients Say</h2>
+
+      <button type="button" id="testimonial-prev" class="circle-arrow-btn arrow-prev" aria-label="Previous testimonials"></button>
+      <button type="button" id="testimonial-next" class="circle-arrow-btn arrow-next" aria-label="Next testimonials"></button>
+
+      <div id="testimonials-grid" class="testimonials-grid"></div>
+
+      <div id="testimonial-dots" class="carousel-dots">
+        <button type="button" class="carousel-dot" aria-label="Testimonial slide 1"></button>
+        <button type="button" class="carousel-dot" aria-label="Testimonial slide 2"></button>
+        <button type="button" class="carousel-dot active" aria-label="Testimonial slide 3"></button>
+        <button type="button" class="carousel-dot" aria-label="Testimonial slide 4"></button>
+      </div>
+    </section>
+
+    <!-- 7. FLAGSHIP LOCATION SHOWCASE (663 x 467) -->
+    <section id="location" class="location-section">
+      <span class="eyebrow-gold location-eyebrow">Cinema Halls</span>
+      <h2 class="location-heading">Explore Our Extensive Screening Experiences</h2>
+      <p class="location-sub">
+        Explore our flagship auditoriums crafted to elevate every movie night, from stadium IMAX Laser halls and Dolby
+        Atmos stages to intimate GOLD VIP lounges across Alexandria and Cairo.
+      </p>
+
+      <div class="timeline-line4"></div>
+      <img
+        class="loc-img loc-img-right"
+        src="https://media.istockphoto.com/id/1440627430/photo/private-luxury-home-cinema-room.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=UMkArjW6KVCNEHQlMtLoCwpStbp7YK_I-nFbOJ77gy8="
+        alt="Lumière Gold Theater Preview"
+      />
+      <img
+        class="loc-img loc-img-center"
+        src="https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/how-imax-3d-works-featured-image-1-1.webp"
+        alt="Lumière City Centre IMAX Auditorium"
+      />
+      <span class="location-overlap-title">City Centre</span>
+      <img
+        class="loc-img loc-img-left"
+        src="https://archello.s3.eu-central-1.amazonaws.com/images/2020/10/21/metaphor-interior-architecture-cin--polis--modern-sophisticated-movie-theater-cinemas-archello.1603261330.2612.jpg"
+        alt="Lumière Lounge Preview"
+      />
+      <span class="timeline-marker"></span>
+      <div class="find-location-label">Find<br />Your Location</div>
+    </section>
+
+    <!-- 8. BOTTOM CTA BANNER -->
+    <section class="cta-banner-section">
+      <div class="cta-banner-box">
+        <p class="cta-banner-text">
+          Discover your ideal movie night effortlessly—browse our latest showtimes and enjoy exceptional comfort and
+          sound.
+        </p>
+        <a href="booking.html" class="cta-banner-btn">Book Your Seats Today — Reserve Your Seat</a>
+      </div>
+    </section>
+
+    <!-- 9. FOOTER + COPYRIGHT -->
+    <footer class="site-footer-wrap">
+      <div class="footer-main">
+        <a href="index.html" class="footer-logo-link">LUMIÈRE</a>
+
+        <ul class="footer-col footer-col-1">
+          <li><a class="footer-link" href="index.html">Home</a></li>
+          <li><a class="footer-link" href="movies.html">Movies</a></li>
+          <li><a class="footer-link" href="#about">About Us</a></li>
+        </ul>
+
+        <ul class="footer-col footer-col-2">
+          <li><a class="footer-link" href="booking.html">Book Tickets</a></li>
+          <li><a class="footer-link" href="login.html">Login</a></li>
+          <li><a class="footer-link" href="signup.html">Sign Up</a></li>
+        </ul>
+
+        <div class="footer-col-title">Contact Info</div>
+        <img class="footer-phone-icon" src="assets/icons/phone.png" alt="" width="21" height="18" />
+        <span class="footer-info-text footer-phone-text">+20 3 584 7710</span>
+        <img class="footer-pin-icon" src="assets/icons/pin.png" alt="" width="20" height="18" />
+        <span class="footer-info-text footer-address-text">City Centre, Alexandria</span>
+
+        <ul class="footer-col footer-col-4">
+          <li><a class="footer-link footer-info-text" href="mailto:bookings@lumierecinema.eg">bookings@lumierecinema.eg</a></li>
+          <li><a class="footer-link footer-info-text" href="mailto:concierge@lumierecinema.eg">concierge@lumierecinema.eg</a></li>
+          <li><a class="footer-link footer-info-text" href="mailto:events@lumierecinema.eg">events@lumierecinema.eg</a></li>
+        </ul>
+      </div>
+
+      <div class="copyright-bar">
+        <span class="copyright-text">&copy; 2026 Lumière Cinema. All Rights Reserved.</span>
+        <a class="social-links" href="#location" aria-label="Follow Lumière Cinema on social media">
+          <img src="assets/icons/socials.png" alt="" width="139" height="43" />
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/movies-data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Movies — Lumière Cinema</title>
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/manage.css" />
+</head>
+<body>
+  <header class="inner-header">
+    <nav class="inner-nav" aria-label="Main Navigation">
+      <a href="index.html" class="brand-link">
+        <img class="brand-logo" src="assets/logo-light.svg" alt="Lumière Cinema Logo" />
+      </a>
+      <ul class="inner-nav-links">
+        <li><a class="inner-nav-link" href="index.html">Home</a></li>
+        <li><a class="inner-nav-link" href="movies.html">Movies</a></li>
+        <li><a class="inner-nav-link" href="booking.html">Book Tickets</a></li>
+        <li><a class="inner-nav-link active" href="manage.html">Manage</a></li>
+        <li><a id="nav-login-link" class="inner-nav-link" href="login.html">Login</a></li>
+        <li><a id="nav-signup-link" class="inner-nav-link" href="signup.html">Sign Up</a></li>
+      </ul>
+      <div class="inner-nav-actions">
+        <span id="nav-user-slot" class="user-pill"></span>
+        <button type="button" id="theme-toggle-btn" class="theme-btn">Light Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <div class="catalog-header">
+      <div>
+        <span class="gold-eyebrow">Cinema Administration</span>
+        <h1 class="serif-title catalog-title">Manage Movies</h1>
+        <p class="catalog-sub">
+          Add a new movie, edit its details or remove it. Every change is saved in the database and appears on the Home, Movies and Booking pages.
+        </p>
+      </div>
+    </div>
+
+    <div class="manage-layout">
+      <section class="booking-panel manage-form-panel">
+        <h2 id="manage-form-heading" class="serif-title panel-heading">Add a Movie</h2>
+
+        <form id="movie-form" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="movie-title">Title *</label>
+            <input id="movie-title" type="text" class="field-input" placeholder="e.g. Spider-Man: Brand New Day" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="movie-short-title">Short Title (shown on the Home page)</label>
+            <input id="movie-short-title" type="text" class="field-input" placeholder="e.g. Spider-Man" />
+          </div>
+
+          <div class="form-grid-3">
+            <div class="field-group">
+              <label class="field-label" for="movie-genre">Genre *</label>
+              <select id="movie-genre" class="field-select">
+                <option value="Action">Action</option>
+                <option value="Sci-Fi">Sci-Fi</option>
+                <option value="Animation">Animation</option>
+                <option value="Drama">Drama</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="movie-duration">Duration *</label>
+              <input id="movie-duration" type="text" class="field-input" placeholder="e.g. 128 min" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="movie-rating">Age Rating *</label>
+              <input id="movie-rating" type="text" class="field-input" placeholder="e.g. 12+" />
+            </div>
+          </div>
+
+          <div class="form-grid-2 form-grid-tight">
+            <div class="field-group">
+              <label class="field-label" for="movie-release">Release Date</label>
+              <input id="movie-release" type="text" class="field-input" placeholder="e.g. 25 Dec 2026" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="movie-director">Director</label>
+              <input id="movie-director" type="text" class="field-input" placeholder="e.g. Jake Kasdan" />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="movie-cast">Cast (separate names with commas)</label>
+            <input id="movie-cast" type="text" class="field-input" placeholder="e.g. Tom Holland, Zendaya" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="movie-poster">Poster Image Address *</label>
+            <input id="movie-poster" type="text" class="field-input" placeholder="https://..." />
+          </div>
+
+          <fieldset class="field-group manage-fieldset">
+            <legend class="field-label">Available Formats * (at least one)</legend>
+            <div class="manage-checks">
+              <label class="manage-check"><input type="checkbox" name="movie-format" value="Standard" checked /> Standard</label>
+              <label class="manage-check"><input type="checkbox" name="movie-format" value="IMAX" /> IMAX</label>
+              <label class="manage-check"><input type="checkbox" name="movie-format" value="4DX" /> 4DX</label>
+              <label class="manage-check"><input type="checkbox" name="movie-format" value="GOLD" /> GOLD</label>
+            </div>
+          </fieldset>
+
+          <div class="field-group">
+            <label class="field-label" for="movie-synopsis">Synopsis *</label>
+            <textarea id="movie-synopsis" class="field-input manage-textarea" rows="4" placeholder="Short description of the story"></textarea>
+          </div>
+
+          <label class="manage-check manage-feature-check">
+            <input id="movie-featured" type="checkbox" /> Show on the Home page (the first 4 featured movies are displayed)
+          </label>
+
+          <div class="manage-form-actions">
+            <button id="movie-submit-btn" type="submit" class="btn-primary">Add Movie</button>
+            <button id="movie-cancel-btn" type="button" class="btn-secondary hidden">Cancel Editing</button>
+          </div>
+          <div id="manage-feedback" class="form-feedback" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <section class="manage-list-panel">
+        <h2 id="manage-list-heading" class="serif-title panel-heading">Movies in the Database</h2>
+        <div id="manage-movies-list" class="manage-list" aria-label="Movies in the database"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="inner-footer">
+    <div class="inner-footer-row">
+      <span>&copy; 2026 Lumière Cinema. All Rights Reserved.</span>
+      <span>City Centre Alexandria &bull; Mall of Egypt &bull; City Centre Almaza</span>
+    </div>
+  </footer>
+
+  <script src="js/movies-data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/manage.js"></script>
+</body>
+</html>

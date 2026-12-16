@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Tickets — Lumière Cinema</title>
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="inner-header">
+    <nav class="inner-nav" aria-label="Main Navigation">
+      <a href="index.html" class="brand-link">
+        <img class="brand-logo" src="assets/logo-light.svg" alt="Lumière Cinema Logo" />
+      </a>
+      <ul class="inner-nav-links">
+        <li><a class="inner-nav-link" href="index.html">Home</a></li>
+        <li><a class="inner-nav-link" href="movies.html">Movies</a></li>
+        <li><a class="inner-nav-link active" href="booking.html">Book Tickets</a></li>
+        <li><a class="inner-nav-link" href="manage.html">Manage</a></li>
+        <li><a id="nav-login-link" class="inner-nav-link" href="login.html">Login</a></li>
+        <li><a id="nav-signup-link" class="inner-nav-link" href="signup.html">Sign Up</a></li>
+      </ul>
+      <div class="inner-nav-actions">
+        <span id="nav-user-slot" class="user-pill"></span>
+        <button type="button" id="theme-toggle-btn" class="theme-btn">Light Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <div class="catalog-header">
+      <div>
+        <span class="gold-eyebrow">Reserve Your Seats</span>
+        <h1 class="serif-title catalog-title">Cinema Ticket Booking</h1>
+        <p class="catalog-sub">
+          Choose your screening, pick your seats on the interactive hall map, and receive your instant e-ticket.
+        </p>
+      </div>
+    </div>
+
+    <div class="booking-layout">
+      <section class="booking-panel">
+        <h2 class="serif-title panel-heading">1. Screening &amp; Seat Selection</h2>
+
+        <div class="form-grid-2">
+          <div class="field-group">
+            <label class="field-label" for="booking-movie-select">Movie</label>
+            <select id="booking-movie-select" class="field-select"></select>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="booking-branch-select">Cinema Branch</label>
+            <select id="booking-branch-select" class="field-select"></select>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="booking-date-input">Date</label>
+            <input id="booking-date-input" type="date" class="field-input" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="booking-format-select">Experience Format</label>
+            <select id="booking-format-select" class="field-select"></select>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="booking-time-select">Showtime</label>
+          <select id="booking-time-select" class="field-select"></select>
+        </div>
+
+        <div class="screen-arc">
+          <div class="screen-bar"></div>
+          <span class="screen-caption">Cinema Screen This Way</span>
+        </div>
+
+        <div id="seat-map" class="seat-map" aria-label="Interactive Cinema Seat Map"></div>
+
+        <div class="seat-legend">
+          <span class="legend-item"><span class="legend-swatch swatch-available"></span> Standard</span>
+          <span class="legend-item"><span class="legend-swatch swatch-vip"></span> VIP Recliner (+40 EGP)</span>
+          <span class="legend-item"><span class="legend-swatch swatch-selected"></span> Selected</span>
+          <span class="legend-item"><span class="legend-swatch swatch-occupied"></span> Occupied</span>
+        </div>
+      </section>
+
+      <aside class="booking-panel">
+        <h2 class="serif-title panel-heading">2. Booking Summary</h2>
+
+        <div class="summary-movie-row">
+          <img id="summary-poster" class="summary-thumb" src="" alt="Selected Movie" />
+          <div>
+            <h3 id="summary-movie-title" class="serif-title"></h3>
+            <p id="summary-movie-meta" class="catalog-meta"></p>
+          </div>
+        </div>
+
+        <div class="summary-lines">
+          <div class="summary-line">
+            <span class="summary-line-muted">Branch</span>
+            <strong id="summary-branch"></strong>
+          </div>
+          <div class="summary-line">
+            <span class="summary-line-muted">Format</span>
+            <strong id="summary-format"></strong>
+          </div>
+          <div class="summary-line">
+            <span class="summary-line-muted">Showtime</span>
+            <strong id="summary-time"></strong>
+          </div>
+          <div class="summary-line">
+            <span class="summary-line-muted">Selected Seats</span>
+            <strong id="summary-seats">None selected</strong>
+          </div>
+          <div class="summary-line summary-total">
+            <span>Total</span>
+            <span id="summary-total">0 EGP</span>
+          </div>
+        </div>
+
+        <form id="booking-form">
+          <div class="field-group">
+            <label class="field-label" for="guest-name">Full Name</label>
+            <input id="guest-name" type="text" class="field-input" required placeholder="e.g. Ahmed Yasser" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="guest-email">Email Address</label>
+            <input id="guest-email" type="email" class="field-input" required placeholder="name@example.com" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="guest-phone">Phone Number</label>
+            <input id="guest-phone" type="tel" class="field-input" required placeholder="+20 100 000 0000" />
+          </div>
+
+          <button type="submit" class="btn-primary full-width-btn">Confirm &amp; Issue E-Ticket</button>
+          <div id="booking-feedback" class="form-feedback" aria-live="polite"></div>
+        </form>
+
+        <div id="ticket-confirmation-box" class="ticket-confirmation hidden">
+          <span class="gold-eyebrow">Booking Confirmed</span>
+          <div id="confirmed-ticket-code" class="ticket-code"></div>
+          <p id="confirmed-ticket-details" class="catalog-meta"></p>
+        </div>
+      </aside>
+    </div>
+
+    <section id="my-bookings" class="recent-bookings-section">
+      <span class="gold-eyebrow">Ticket History</span>
+      <h2 class="serif-title showtimes-heading">Your Recent Reservations</h2>
+      <div id="recent-bookings-list" class="bookings-list"></div>
+    </section>
+  </main>
+
+  <footer class="inner-footer">
+    <div class="inner-footer-row">
+      <span>&copy; 2026 Lumière Cinema. All Rights Reserved.</span>
+      <span>City Centre Alexandria &bull; Mall of Egypt &bull; City Centre Almaza</span>
+    </div>
+  </footer>
+
+  <script src="js/movies-data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

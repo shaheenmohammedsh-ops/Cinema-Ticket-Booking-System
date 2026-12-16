@@ -1,0 +1,193 @@
+/* Manage page (Phase 2). Uses the colour variables of pages.css, so Light and Dark themes both work. */
+
+.manage-layout {
+  display: grid;
+  grid-template-columns: minmax(340px, 1fr) 1.5fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.manage-form-panel {
+  position: sticky;
+  top: 92px;
+}
+
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 0.8fr;
+  gap: 12px;
+}
+
+.form-grid-tight {
+  margin-bottom: 0;
+}
+
+/* Inputs have a default minimum width: without this they overflow their grid column */
+.manage-form-panel .form-grid-2 > *,
+.manage-form-panel .form-grid-3 > * {
+  min-width: 0;
+}
+
+.manage-form-panel .field-input,
+.manage-form-panel .field-select {
+  width: 100%;
+  min-width: 0;
+}
+
+.manage-textarea {
+  resize: vertical;
+  min-height: 96px;
+  line-height: 1.5;
+}
+
+.manage-fieldset {
+  border: none;
+  padding: 0;
+}
+
+.manage-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.manage-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.manage-check input {
+  accent-color: var(--accent-gold);
+}
+
+.manage-feature-check {
+  margin-bottom: 20px;
+}
+
+.manage-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.manage-form-actions .hidden {
+  display: none;
+}
+
+/* ---------- list of movies ---------- */
+.manage-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.manage-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: var(--shadow-soft);
+}
+
+.manage-row.is-editing {
+  border-color: var(--accent-gold);
+}
+
+.manage-thumb {
+  width: 56px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 4px;
+  background-color: #14161b;
+  flex-shrink: 0;
+}
+
+.manage-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.manage-movie-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.manage-featured-tag {
+  display: inline-block;
+  margin-left: 8px;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  border: 1px solid var(--accent-gold);
+  border-radius: 4px;
+  padding: 1px 6px;
+  vertical-align: middle;
+}
+
+.manage-row-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.manage-row-actions .btn-primary,
+.manage-row-actions .btn-secondary,
+.btn-danger {
+  padding: 7px 14px;
+  font-size: 12.5px;
+}
+
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: var(--danger);
+  border: 1.5px solid var(--danger);
+  font-family: inherit;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-danger:hover {
+  background-color: var(--danger);
+  color: #ffffff;
+}
+
+@media (max-width: 920px) {
+  .manage-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .manage-form-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 560px) {
+  .form-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .manage-row {
+    flex-wrap: wrap;
+  }
+
+  .manage-row-actions {
+    width: 100%;
+  }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Details — Lumière Cinema</title>
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="inner-header">
+    <nav class="inner-nav" aria-label="Main Navigation">
+      <a href="index.html" class="brand-link">
+        <img class="brand-logo" src="assets/logo-light.svg" alt="Lumière Cinema Logo" />
+      </a>
+      <ul class="inner-nav-links">
+        <li><a class="inner-nav-link" href="index.html">Home</a></li>
+        <li><a class="inner-nav-link active" href="movies.html">Movies</a></li>
+        <li><a class="inner-nav-link" href="booking.html">Book Tickets</a></li>
+        <li><a class="inner-nav-link" href="manage.html">Manage</a></li>
+        <li><a id="nav-login-link" class="inner-nav-link" href="login.html">Login</a></li>
+        <li><a id="nav-signup-link" class="inner-nav-link" href="signup.html">Sign Up</a></li>
+      </ul>
+      <div class="inner-nav-actions">
+        <span id="nav-user-slot" class="user-pill"></span>
+        <button type="button" id="theme-toggle-btn" class="theme-btn">Light Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <section class="details-hero">
+      <img id="detail-poster" class="details-poster" src="" alt="Movie Poster" />
+
+      <div>
+        <span class="gold-eyebrow">Now Showing</span>
+        <h1 id="detail-title" class="serif-title details-title">Loading Movie...</h1>
+        <div id="detail-tags" class="details-tags"></div>
+        <p id="detail-synopsis" class="details-synopsis"></p>
+
+        <div class="details-specs">
+          <div>
+            <div class="spec-label">Director</div>
+            <div id="detail-director" class="spec-value"></div>
+          </div>
+          <div>
+            <div class="spec-label">Release Date</div>
+            <div id="detail-release" class="spec-value"></div>
+          </div>
+          <div>
+            <div class="spec-label">Starring</div>
+            <div id="detail-cast" class="spec-value"></div>
+          </div>
+          <div>
+            <div class="spec-label">Language</div>
+            <div id="detail-language" class="spec-value"></div>
+          </div>
+        </div>
+
+        <a id="detail-book-btn" href="booking.html" class="btn-primary">Book Tickets</a>
+      </div>
+    </section>
+
+    <section class="showtimes-card">
+      <span class="gold-eyebrow">Select A Showtime</span>
+      <h2 class="serif-title showtimes-heading">Available Branches &amp; Formats</h2>
+      <div id="showtimes-container"></div>
+    </section>
+  </main>
+
+  <footer class="inner-footer">
+    <div class="inner-footer-row">
+      <span>&copy; 2026 Lumière Cinema. All Rights Reserved.</span>
+      <span>City Centre Alexandria &bull; Mall of Egypt &bull; City Centre Almaza</span>
+    </div>
+  </footer>
+
+  <script src="js/movies-data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/movie-details.js"></script>
+</body>
+</html>

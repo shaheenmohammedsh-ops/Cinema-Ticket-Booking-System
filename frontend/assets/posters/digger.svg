@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Digger movie poster">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1d10"/>
+      <stop offset="0.55" stop-color="#14100b"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.38" r="0.5">
+      <stop offset="0" stop-color="#d99b38" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#d99b38" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect width="400" height="600" fill="url(#glow)"/>
+  <rect x="14" y="14" width="372" height="572" fill="none" stroke="#d99b38" stroke-width="1.5" opacity="0.7"/>
+  <text x="200" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#d99b38">A COMEDY OF CATASTROPHIC PROPORTIONS</text>
+  <path d="M120 360 L200 190 L280 360 Z" fill="#0b0a08" opacity="0.85"/>
+  <circle cx="200" cy="190" r="26" fill="#d99b38" opacity="0.9"/>
+  <rect x="60" y="360" width="280" height="6" fill="#d99b38" opacity="0.8"/>
+  <text x="200" y="455" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="64" letter-spacing="6" fill="#ffffff">DIGGER</text>
+  <text x="200" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="3" fill="#e8ac4c">TOM CRUISE</text>
+  <text x="200" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="12" letter-spacing="2" fill="#c1c6d0">A FILM BY ALEJANDRO G. IÑÁRRITU</text>
+</svg>

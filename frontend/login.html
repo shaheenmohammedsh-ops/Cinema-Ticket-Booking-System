@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Lumière Cinema</title>
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="inner-header">
+    <nav class="inner-nav" aria-label="Main Navigation">
+      <a href="index.html" class="brand-link">
+        <img class="brand-logo" src="assets/logo-light.svg" alt="Lumière Cinema Logo" />
+      </a>
+      <ul class="inner-nav-links">
+        <li><a class="inner-nav-link" href="index.html">Home</a></li>
+        <li><a class="inner-nav-link" href="movies.html">Movies</a></li>
+        <li><a class="inner-nav-link" href="booking.html">Book Tickets</a></li>
+        <li><a class="inner-nav-link" href="manage.html">Manage</a></li>
+        <li><a id="nav-login-link" class="inner-nav-link active" href="login.html">Login</a></li>
+        <li><a id="nav-signup-link" class="inner-nav-link" href="signup.html">Sign Up</a></li>
+      </ul>
+      <div class="inner-nav-actions">
+        <span id="nav-user-slot" class="user-pill"></span>
+        <button type="button" id="theme-toggle-btn" class="theme-btn">Light Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-wrapper">
+    <section class="auth-card">
+      <span class="gold-eyebrow">Member Access</span>
+      <h1 class="serif-title auth-title">Welcome Back</h1>
+      <p class="auth-sub">Sign in to manage your Lumière Cinema reservations and VIP rewards.</p>
+
+      <form id="login-form">
+        <div class="field-group">
+          <label class="field-label" for="login-email">Email Address</label>
+          <input id="login-email" type="email" class="field-input" required placeholder="name@example.com" />
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="login-password">Password</label>
+          <div class="password-row">
+            <input
+              id="login-password"
+              type="password"
+              class="field-input"
+              required
+              placeholder="Enter your password"
+            />
+            <button type="button" class="toggle-pass-btn" data-target="login-password">Show</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary full-width-btn">Sign In</button>
+        <div id="auth-feedback" class="form-feedback" aria-live="polite"></div>
+      </form>
+
+      <p class="auth-switch">
+        New to Lumière Cinema?
+        <a href="signup.html" class="auth-switch-link">Create an account</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="inner-footer">
+    <div class="inner-footer-row">
+      <span>&copy; 2026 Lumière Cinema. All Rights Reserved.</span>
+      <span>City Centre Alexandria &bull; Mall of Egypt &bull; City Centre Almaza</span>
+    </div>
+  </footer>
+
+  <script src="js/movies-data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
